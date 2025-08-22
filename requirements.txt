@@ -1,0 +1,71 @@
+# === Core ML stack ===
+torch>=2.3.0             # GPU (CUDA/MPS) + CPU support
+torchvision>=0.18.0
+torchaudio>=2.3.0
+
+# === Hugging Face ecosystem ===
+transformers>=4.42.0     # Model loading & generation
+accelerate>=0.31.0       # Device placement & sharded loading
+safetensors>=0.4.3       # Safe checkpoint format (Meta uses this)
+sentencepiece>=0.2.0     # Tokenizer for Llama models
+peft>=0.11.1             # LoRA / QLoRA adapters
+datasets>=2.20.0         # Dataset handling
+evaluate>=0.4.1          # Evaluation utilities
+
+# === Vector search / pre-narrower ===
+faiss-cpu>=1.8.0         # Vector store (use faiss-gpu if on CUDA server)
+rapidfuzz>=3.9.0         # Fuzzy alias matching for ontology narrowing
+
+# === Meta CLI ===
+llama-stack>=0.0.41      # Meta’s CLI for downloading + quick runs
+
+# === Utilities ===
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0      # Metrics, confusion matrix
+pydantic>=2.8.0          # JSON Schema validation
+tqdm>=4.66.0             # Progress bars
+pyyaml>=6.0.1            # Configs
+jupyter>=1.0.0           # For notebooks
+
+
+# === Core ML stack ===
+# Apple Silicon: install torch/macOS wheels with MPS enabled
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+# === Hugging Face ecosystem ===
+transformers==4.42.4     # Llama-3 support
+accelerate==0.31.0       # Device placement & sharded loading
+safetensors==0.4.3       # Safe weight format (Meta uses this)
+sentencepiece==0.2.0     # Tokenizer for Llama
+
+# === Fine-tuning & adapters ===
+peft==0.11.1             # LoRA / QLoRA
+bitsandbytes==0.43.1; sys_platform != "darwin" 
+# (bitsandbytes not supported on macOS; GPU servers only)
+
+# === Datasets & evaluation ===
+datasets==2.20.0
+evaluate==0.4.1
+scikit-learn==1.5.1      # Metrics, confusion matrix
+numpy==1.26.4
+pandas==2.2.2
+tqdm==4.66.4
+
+# === Vector search & fuzzy matching ===
+faiss-cpu==1.8.0.post1   # For candidate narrowing
+rapidfuzz==3.9.3
+
+# === Validation & schema ===
+pydantic==2.8.2
+jsonschema==4.23.0
+pyyaml==6.0.2
+
+# === Dev utilities ===
+jupyter==1.0.0
+ipykernel==6.29.5
+
+# === Meta CLI ===
+llama-stack==0.0.41

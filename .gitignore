@@ -1,0 +1,29 @@
+# === Python ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === macOS cruft ===
+.DS_Store
+
+# === Heavy model weights (keep out of Git) ===
+models/base/
+models/merged/
+models/quantized/
+*.gguf
+*.pth
+*.safetensors
+
+# === Data dumps ===
+data/raw/
+experiments/outputs/
+
+# === Generated reports ===
+reports/*.png
+
+# === Local config ===
+.env
